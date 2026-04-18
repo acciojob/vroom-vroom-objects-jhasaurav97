@@ -13,9 +13,12 @@ function SportsCar(make, model, topSpeed) {
 	this.topSpeed = topSpeed;
 
 	this.getTopSpeed = function(){
-		return `${topSpeed}`;
+		return this.topSpeed;
 	}
 }
+
+SportsCar.prototype = Object.create(Car.prototype);
+SportsCar.prototype.contructor = SportsCar;
 
 // Do not change the code below
 window.Car = Car;
